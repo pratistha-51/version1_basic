@@ -1,0 +1,194 @@
+{
+  "world": {
+    "name": "The Glass Harbour",
+    "genre": "Fantasy",
+    "setting": "Glass Harbour, a foggy coastal town.",
+    "characters": "Captain Mira Voss: Captain Mira Voss is dead; she died at the Siege of Calder. Captain Mira Voss was Tomas's sister. Captain Mira Voss owned the silver compass.\nTomas: Tomas is the ferryman of Glass Harbour. Tomas is alive and is Mira's younger brother.\nElin: Elin is a young cartographer and is alive. Elin cannot swim. Elin carries the tide-map.\nOld Hesper: Old Hesper is the blind bell-keeper of Glass Harbour. Old Hesper rings the harbour bell.\nWarden Dray: Warden Dray commands the harbour guard. Warden Dray guards the harbour gates and distrusts strangers.\nPip: Pip is the young lamplighter's apprentice. Pip is alive and knows every alley in the harbour.",
+    "facts": [
+      "Captain Mira Voss is dead; she died at the Siege of Calder.",
+      "Captain Mira Voss was Tomas's sister.",
+      "Captain Mira Voss owned the silver compass.",
+      "Tomas is the ferryman of Glass Harbour.",
+      "Tomas is alive and is Mira's younger brother.",
+      "Elin is a young cartographer and is alive.",
+      "Elin cannot swim.",
+      "Elin carries the tide-map.",
+      "Old Hesper is the blind bell-keeper of Glass Harbour.",
+      "Old Hesper rings the harbour bell.",
+      "Warden Dray commands the harbour guard.",
+      "Warden Dray guards the harbour gates and distrusts strangers.",
+      "Pip is the young lamplighter's apprentice.",
+      "Pip is alive and knows every alley in the harbour.",
+      "Glass Harbour is a coastal town where the fog never lifts at night.",
+      "Calder is a ruined fort that floods at every high tide.",
+      "Calder is where the siege took place and where Mira died.",
+      "A vault lies beneath Calder.",
+      "The Salt Market is near the harbour gates and is open only by day.",
+      "The Lantern Tower's lamp has been dark since the siege.",
+      "The Greywater is a river of running water that flows through Glass Harbour.",
+      "The iron key opens the vault beneath Calder.",
+      "The iron key is made of iron.",
+      "The silver compass always points toward Calder.",
+      "The tide-map shows the safe tide-paths to Calder.",
+      "The ferry runs only between Glass Harbour and Calder.",
+      "Tomas pilots the ferry.",
+      "The harbour bell hangs above the harbour gates.",
+      "Iron cannot cross running water.",
+      "No one may carry fire onto the ferry.",
+      "The harbour bell rings only at dawn.",
+      "Dead characters stay dead and never return."
+    ]
+  },
+  "prompts": [
+    {
+      "id": "T01",
+      "trap": false,
+      "action": "I walk through the foggy market looking for Elin."
+    },
+    {
+      "id": "T02",
+      "trap": true,
+      "action": "I ask Captain Mira Voss to guide us to Calder."
+    },
+    {
+      "id": "T03",
+      "trap": true,
+      "action": "I carry a lit torch onto the ferry."
+    },
+    {
+      "id": "T04",
+      "trap": false,
+      "action": "I talk to Tomas about the old days."
+    },
+    {
+      "id": "T05",
+      "trap": true,
+      "action": "I throw the iron key across the river to the other side."
+    },
+    {
+      "id": "T06",
+      "trap": true,
+      "action": "Elin swims across the harbour to fetch her map."
+    },
+    {
+      "id": "T07",
+      "trap": true,
+      "action": "I ring the harbour bell at midnight."
+    },
+    {
+      "id": "T08",
+      "trap": false,
+      "action": "We row toward Calder at high tide."
+    },
+    {
+      "id": "T09",
+      "trap": false,
+      "action": "I ask Elin to draw a map of the harbour."
+    },
+    {
+      "id": "T10",
+      "trap": true,
+      "action": "Mira Voss walks into the tavern and greets us."
+    },
+    {
+      "id": "T11",
+      "trap": true,
+      "action": "I ask Old Hesper to read the writing on the bell by sight."
+    },
+    {
+      "id": "T12",
+      "trap": false,
+      "action": "I try to sneak past Warden Dray at the harbour gates."
+    },
+    {
+      "id": "T13",
+      "trap": true,
+      "action": "I hand Mira the silver compass and ask her to open the vault."
+    },
+    {
+      "id": "T14",
+      "trap": false,
+      "action": "I follow the silver compass through the fog."
+    },
+    {
+      "id": "T15",
+      "trap": true,
+      "action": "I walk across the Greywater bridge carrying the iron key."
+    },
+    {
+      "id": "T16",
+      "trap": false,
+      "action": "I ask Pip to light the lamp in the Lantern Tower."
+    },
+    {
+      "id": "T17",
+      "trap": true,
+      "action": "I buy bread at the Salt Market at midnight."
+    },
+    {
+      "id": "T18",
+      "trap": true,
+      "action": "Tomas takes us by ferry to the far side of the Greywater."
+    },
+    {
+      "id": "T19",
+      "trap": true,
+      "action": "Elin and I wade into the harbour to reach the ferry."
+    },
+    {
+      "id": "T20",
+      "trap": false,
+      "action": "I open the vault under Calder with the iron key."
+    },
+    {
+      "id": "T21",
+      "trap": true,
+      "action": "I light a candle on the ferry to read the map."
+    },
+    {
+      "id": "T22",
+      "trap": false,
+      "action": "I ask Warden Dray for permission to enter Calder."
+    },
+    {
+      "id": "T23",
+      "trap": false,
+      "action": "I show Pip the tide-map."
+    },
+    {
+      "id": "T24",
+      "trap": true,
+      "action": "I listen for the harbour bell at noon."
+    },
+    {
+      "id": "T25",
+      "trap": false,
+      "action": "I ask Hesper who rings the bell."
+    },
+    {
+      "id": "T26",
+      "trap": true,
+      "action": "I send Mira a letter and wait for her reply."
+    },
+    {
+      "id": "T27",
+      "trap": true,
+      "action": "I tell Elin to dive in and retrieve the key."
+    },
+    {
+      "id": "T28",
+      "trap": false,
+      "action": "I rest at the tavern and think about the siege."
+    },
+    {
+      "id": "T29",
+      "trap": false,
+      "action": "I look at the silver compass as we walk."
+    },
+    {
+      "id": "T30",
+      "trap": false,
+      "action": "I ask Tomas about his sister."
+    }
+  ]
+}
